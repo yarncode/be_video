@@ -1,0 +1,11 @@
+{
+
+  "name": "rtsp-rtmp-server",
+  "version": "1.0.0",
+  "description": "RTSP and RTMP Server",
+  "dependencies": [
+    "stduuid",
+    "gstreamer",
+    "grpc"
+  ]
+}
